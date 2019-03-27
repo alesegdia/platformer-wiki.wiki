@@ -21,3 +21,11 @@ Same as dumb walker but in the air.
 ## Flying chaser
 
 Follows the player in the air with an optional stop. An example of this kind of enemy are the eyes in Rogue Legacy.
+
+## Cone shooter
+
+
+
+## Wall walker
+
+This enemy can turn around to follow the whole shape of a platform or a group of platforms.
