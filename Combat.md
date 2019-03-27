@@ -19,3 +19,7 @@ Going a bit faster while damaging enemies in front. Wario does this. Can also be
 ## Homming shot
 
 ## Big slow shot
+
+## Option shooter
+
+## Shield
