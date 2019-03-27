@@ -6,7 +6,7 @@ It's-a-me... Mario.
 
 ## Tackling
 
-Going a bit faster while damaging enemies in front. Wario does this.
+Going a bit faster while damaging enemies in front. Wario does this. Can also be a powerup.
 
 ## Single shot
 
