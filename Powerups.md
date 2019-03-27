@@ -5,3 +5,7 @@
 ## Gliding
 
 ## Higher jump
+
+## Tackling
+
+Going a bit faster while breaking tiles in front. Wario does this. Can also be an attack.
