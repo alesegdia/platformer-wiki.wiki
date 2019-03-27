@@ -1,0 +1,23 @@
+# Enemies
+
+In this page we will have models of enemy behaviour
+
+## Dumb walker
+
+This kind of enemy use to be an enemy that just walks in a single platform from one side to another without even caring about the player, but dealing damage on contact.
+
+## Jumper
+
+The jumper can be following the player or not. The command succession would be, stop by N seconds, make a jump to the player.
+
+## Jumper Chaser
+
+The jumper chaser follows the player and when it's near enough, it will jump over the player.
+
+## Dumb flyer
+
+Same as dumb walker but in the air.
+
+## Flying chaser
+
+Follows the player in the air with an optional stop. An example of this kind of enemy are the eyes in Rogue Legacy.
