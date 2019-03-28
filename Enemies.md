@@ -37,3 +37,7 @@ Despite the epic name this enemy can have, it just appears from a gap in the flo
 ## Platform sniffer
 
 Walks dumbly in a platform until the player steps on the platform and then, it quickly run to the player.
+
+## Flying teleporter
+
+This enemy would teleport in the air from places to places, doing an attack when it's stopped. The attack can be a strike of a good number of shots.
