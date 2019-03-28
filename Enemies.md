@@ -24,8 +24,12 @@ Follows the player in the air with an optional stop. An example of this kind of 
 
 ## Cone shooter
 
-
+Shooting in cone with N > 1 projectiles with an angle
 
 ## Wall walker
 
 This enemy can turn around to follow the whole shape of a platform or a group of platforms.
+
+## Abism emerger
+
+Despite the epic name this enemy can have, it just appears from a gap in the floor or some kind of tube and launches itself to the player direction and exploding on contact with map.
