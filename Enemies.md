@@ -33,3 +33,7 @@ This enemy can turn around to follow the whole shape of a platform or a group of
 ## Abism emerger
 
 Despite the epic name this enemy can have, it just appears from a gap in the floor or some kind of tube and launches itself to the player direction and exploding on contact with map.
+
+## Platform sniffer
+
+Walks dumbly in a platform until the player steps on the platform and then, it quickly run to the player.
