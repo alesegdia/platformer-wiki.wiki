@@ -1,4 +1,4 @@
-# Powerups
+# Movement
 
 ## Double jump
 
