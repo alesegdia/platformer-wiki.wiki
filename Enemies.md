@@ -24,7 +24,11 @@ Follows the player in the air with an optional stop. An example of this kind of 
 
 ## Cone shooter
 
-Shooting in cone with N > 1 projectiles with an angle
+Shooting in cone with N > 1 projectiles aiming up.
+
+## Spore spawner
+
+An example could be some kind of flower monster which shots spores that slowly fall to the floor, dealing damage on contact.
 
 ## Wall walker
 
