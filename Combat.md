@@ -12,17 +12,14 @@ It's-a-me... Mario.
 
 Going a bit faster while damaging enemies in front. Wario does this. Can also be a powerup.
 
-## Single shot
+## Shooting
 
-## Double parallel shot
-
-## Cone shot
-
-## Sine shot
-
-## Homming shot
-
-## Big slow shot
+1. Single shot
+2. Double parallel shot
+3. Cone shot
+4. Sine shot
+5. Homming shot
+6. Big slow shot
 
 ## Option shooter
 
