@@ -28,7 +28,7 @@ Shooting in cone with N > 1 projectiles aiming up.
 
 ## Spore spawner
 
-An example could be some kind of flower monster which shots spores that slowly fall to the floor, dealing damage on contact.
+An example could be some kind of flower monster which shots killable spores that slowly fall to the floor, dealing damage on contact.
 
 ## Wall walker
 
