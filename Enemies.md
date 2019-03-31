@@ -1,6 +1,6 @@
 # Enemies
 
-In this page we will have models of enemy behaviour
+In this page we will have models of enemy behaviour.
 
 ## Dumb walker
 
