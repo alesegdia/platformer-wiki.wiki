@@ -45,3 +45,7 @@ Walks dumbly in a platform until the player steps on the platform and then, it q
 ## Flying teleporter
 
 This enemy would teleport in the air from places to places, doing an attack when it's stopped. The attack can be a strike of a good number of shots. 
+
+## Cover shooter
+
+Has two states, one with smaller collision box and hence is able to cover behind tiles. Example would be a human shooter.
