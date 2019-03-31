@@ -4,11 +4,11 @@ In this page we will have models of enemy behaviour
 
 ## Dumb walker
 
-This kind of enemy use to be an enemy that just walks in a single platform from one side to another without even caring about the player, but dealing damage on contact.
+Walks in a single platform from one side to another without even caring about the player, but dealing damage on contact.
 
 ## Jumper
 
-The jumper can be following the player or not. The command succession would be, stop by N seconds, make a jump to the player.
+The jumper can be following the player or not. Jumps towards the player and waits N seconds.
 
 ## Jumper Chaser
 
@@ -40,4 +40,4 @@ Walks dumbly in a platform until the player steps on the platform and then, it q
 
 ## Flying teleporter
 
-This enemy would teleport in the air from places to places, doing an attack when it's stopped. The attack can be a strike of a good number of shots.
+This enemy would teleport in the air from places to places, doing an attack when it's stopped. The attack can be a strike of a good number of shots. 
