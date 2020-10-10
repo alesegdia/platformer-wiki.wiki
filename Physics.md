@@ -1,5 +1,3 @@
-# Physics
-
 ## Direct movement
 
 The player has no acceleration and the sprite always obeys the player movement.
